@@ -4,6 +4,7 @@ import get
 
 
 SHYNESS = 30
+
 with open("clemQuotes.txt", "r") as file:
     RESPONSES = file.read().split("\n")
 
