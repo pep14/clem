@@ -19,7 +19,7 @@ class Client(discord.Client):
         author = message.author
         channel = message.channel
 
-        print(f"\n{author.display_name} (@{author.name}) <@{author.id}>\n\"{content}\"")
+        print(f"\n{author.display_name} (@{author.name}) <@{author.id}>\n#{channel.name} <#{channel.id}>\n\"{content}\"")
 
         if author.id == self.application_id:
             return
