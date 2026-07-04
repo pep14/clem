@@ -1,6 +1,7 @@
 import discord
 import random
 import get
+from clemerator import clemerate
 
 
 SHYNESS = 30
@@ -24,11 +25,9 @@ class Client(discord.Client):
         if author.id == self.application_id:
             return
 
-        responding = True \
-            if "clem" in raw or "grakata" in raw \
-            else SHYNESS == random.randint(0, SHYNESS)
-
-        if responding:
+        if "clem" in raw or "grakata" in raw:
+            await channel.send(clemerate())
+        elif SHYNESS == random.randint(0, SHYNESS):
             await channel.send(random.choice(RESPONSES))
 
 
