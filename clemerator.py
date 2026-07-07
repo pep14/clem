@@ -1,6 +1,6 @@
 import random
 
-LENGTH_MAX = 6
+LENGTH_MAX = 3
 WORDS = [
     "Clem", 
     "Grakata"
@@ -29,11 +29,7 @@ ENDINGS = [
 
 def clemerate() -> str:
     sentence = ""
-    remaining = random.choices(
-        population=list(range(1, LENGTH_MAX + 1)),
-        weights=list(range(LENGTH_MAX, 0, -1)),
-        k=1
-    )[0]
+    remaining = random.randint(1, LENGTH_MAX)
 
     while remaining > 0:
         remaining -= 1
