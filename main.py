@@ -31,8 +31,9 @@ class Client(discord.Client):
             await channel.send(random.choice(RESPONSES))
 
 
-intents = discord.Intents.default()
-intents.message_content = True
+if __name__ == "__main__":
+    intents = discord.Intents.default()
+    intents.message_content = True
 
-client = Client(intents=intents)
-client.run(get.token())
+    client = Client(intents=intents)
+    client.run(get.token())
